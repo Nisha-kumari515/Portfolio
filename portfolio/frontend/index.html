@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+ </head>
+</html>
+<body>
+
+    <header>
+        <nav>
+            <div class="left">Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">
+                Hi, My name is <span class="purple">Nisha kumari</span>.
+                <div>and I am a passionate </div>
+                 <span id="element"></span>
+                 <div class="buttons">
+                    <a href="/public/myRESUME.pdf" target="_blank"><button id="one" class="btn">View Resume</button></a>
+                    
+                    <button id="two" class="btn">Visit Github</button>
+                 </div>
+            </div>
+            <div class="rightsection">
+                <img src="/public/images/dev.avif" class="img">
+                
+                
+            </div>
+        </section>
+        <hr/>
+        <section class="secSection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience</h1>
+            <div class="box">
+                <div class="vertical">
+                    <div class="first">
+                        Frontend Developer
+                        HTML, CSS, JavaScript
+                    </div>
+                </div>
+                <div class="vertical">
+                    Backend Developer
+                    Express
+                    Node.js
+                </div>
+                <div class="vertical">
+                    Frameworks
+                    Typescript
+                </div>
+                <div class="vertical">
+                    Data Science
+                    AI\ML
+                </div>
+            </div>
+            
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="fooetr-first">
+                <h3>Nisha's Portfolio</h3>
+
+            </div>
+            <div class="fooetr-second">
+                <ul>
+                    <li>About</li>
+                    
+                </ul>
+            </div>
+            <div class="fooetr-third">
+                <ul>
+                    
+                    <li>Contact me : 8409738254</li>
+                    
+                </ul>
+            </div>
+            <div class="fooetr-fourth">
+                <ul>
+                    
+                    <li>Email:nishakumari10777@gmail.com</li>
+                   
+                </ul>
+            </div>
+        </div>
+        <div class="footer-text-center">
+            Copyright &#169;www.nishakumari.com | All rights reserved
+        </div>
+    </footer>
+    
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+     <!-- Setup and start animation! -->
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'coder'],
+      typeSpeed: 50,
+    });
+  </script>
+  <script src="./app.js"></script>
+</body>

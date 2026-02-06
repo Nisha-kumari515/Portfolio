@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(16, 16, 39);
+    color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rgb(6, 8, 73);
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    list-style: none;
+    margin: 0 23px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    color: rgb(109, 109, 184);
+}
+main hr{
+    border: 0;
+    background-color: #9c97f1;
+    height: 1.2px;
+    margin:40px 84px;
+}
+.left{
+    font-size:1rem;
+}
+.firstsection {
+    display: flex;
+    justify-content: space-around;
+   margin: 35px 0;
+    align-items: center;
+  
+}
+.secSection hr{
+    font-size: 1.6rem;
+}
+.firstsection >div {
+    width: 40%;
+    /* background-color: brown; */
+    
+    
+}
+.leftsection{
+    font-size: 2rem;
+}
+.leftsection .buttons{
+    padding-top: 15px;
+}
+.leftsection .btn{
+    padding: 5px;
+    background-color: #1e2167;
+    color: white;
+    border: 2px solid white;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.rightsection img{
+    width: 60%;
+    border-radius: 49%;
+    margin-top: 40px;
+
+    
+}
+.purple{
+    color: blueviolet;
+}
+#element{
+    color: blueviolet;
+}
+
+.secSection{
+    max-width: 80vw;
+    margin-left: 60px;
+    height: 80vh;
+  
+}
+.text-gray{
+    color: gray;
+}
+.secSection .box{
+    background-color: white;
+    /* width: 80vw; */
+    height: 2px;
+    margin: 15px 0 0 10px;
+    display: flex;
+  
+    
+}
+.secSection .vertical{
+    height: 90px;
+    width: 1px;
+    background-color: white;
+    margin: 0 80px;
+}
+footer{
+    background-color: #0e0e1a;
+    height: 130px;
+   
+}
+.footer{
+    display: flex;
+    padding: 22px 120px;
+    justify-content: space-evenly;
+}
+.footer ul{
+    list-style: none;
+     
+}
+.footer > div{
+    width: 220px;
+}
+
+
+.footer-text-center {
+    height: 40px;
+    text-align: center;
+    color: gray;
+    /* background-color: red; */
+    line-height: 40px;
+    width: 100%;
+}
